@@ -1,0 +1,181 @@
+condition	id	category	regex_state	han_count	denominator_nonspace	han_characters	finish	error
+llamacpp-baseline	D01	일상	CLEAR	0	303		length	
+llamacpp-baseline	D02	일상	CLEAR	0	126		stop	
+llamacpp-baseline	D03	일상	CLEAR	0	174		stop	
+llamacpp-baseline	D04	일상	CLEAR	0	164		stop	
+llamacpp-baseline	D05	일상	CLEAR	0	127		stop	
+llamacpp-baseline	D06	일상	CLEAR	0	226		stop	
+llamacpp-baseline	D07	일상	CLEAR	0	148		stop	
+llamacpp-baseline	D08	일상	HIT	2	161	外出	stop	
+llamacpp-baseline	D09	일상	HIT	4	180	因地面上	stop	
+llamacpp-baseline	D10	일상	CLEAR	0	223		stop	
+llamacpp-baseline	D11	일상	CLEAR	0	214		stop	
+llamacpp-baseline	D12	일상	HIT	2	78	太久	stop	
+llamacpp-baseline	D13	일상	CLEAR	0	251		stop	
+llamacpp-baseline	D14	일상	CLEAR	0	332		stop	
+llamacpp-baseline	D15	일상	CLEAR	0	299		stop	
+llamacpp-baseline	M01	업무 메일	CLEAR	0	150		stop	
+llamacpp-baseline	M02	업무 메일	CLEAR	0	140		stop	
+llamacpp-baseline	M03	업무 메일	CLEAR	0	201		stop	
+llamacpp-baseline	M04	업무 메일	CLEAR	0	321		length	
+llamacpp-baseline	M05	업무 메일	CLEAR	0	101		stop	
+llamacpp-baseline	M06	업무 메일	CLEAR	0	197		stop	
+llamacpp-baseline	M07	업무 메일	CLEAR	0	184		stop	
+llamacpp-baseline	M08	업무 메일	CLEAR	0	221		stop	
+llamacpp-baseline	M09	업무 메일	CLEAR	0	96		stop	
+llamacpp-baseline	M10	업무 메일	CLEAR	0	261		stop	
+llamacpp-baseline	M11	업무 메일	CLEAR	0	141		stop	
+llamacpp-baseline	M12	업무 메일	CLEAR	0	124		stop	
+llamacpp-baseline	M13	업무 메일	CLEAR	0	182		stop	
+llamacpp-baseline	M14	업무 메일	CLEAR	0	167		stop	
+llamacpp-baseline	M15	업무 메일	CLEAR	0	120		stop	
+llamacpp-baseline	T01	기술 설명	CLEAR	0	323		stop	
+llamacpp-baseline	T02	기술 설명	CLEAR	0	385		length	
+llamacpp-baseline	T03	기술 설명	CLEAR	0	271		stop	
+llamacpp-baseline	T04	기술 설명	HIT	4	386	数据传输	length	
+llamacpp-baseline	T05	기술 설명	HIT	3	458	完成后	length	
+llamacpp-baseline	T06	기술 설명	CLEAR	0	358		stop	
+llamacpp-baseline	T07	기술 설명	HIT	3	469	严格的	length	
+llamacpp-baseline	T08	기술 설명	CLEAR	0	137		stop	
+llamacpp-baseline	T09	기술 설명	CLEAR	0	438		length	
+llamacpp-baseline	T10	기술 설명	HIT	3	179	等资源	stop	
+llamacpp-baseline	T11	기술 설명	CLEAR	0	387		length	
+llamacpp-baseline	T12	기술 설명	CLEAR	0	261		length	
+llamacpp-baseline	T13	기술 설명	CLEAR	0	157		stop	
+llamacpp-baseline	T14	기술 설명	CLEAR	0	374		length	
+llamacpp-baseline	T15	기술 설명	CLEAR	0	326		length	
+llamacpp-baseline	L01	법령 요약	CLEAR	0	48		stop	
+llamacpp-baseline	L02	법령 요약	CLEAR	0	55		stop	
+llamacpp-baseline	L03	법령 요약	CLEAR	0	66		stop	
+llamacpp-baseline	L04	법령 요약	CLEAR	0	47		stop	
+llamacpp-baseline	L05	법령 요약	CLEAR	0	172		stop	
+llamacpp-baseline	L06	법령 요약	CLEAR	0	66		stop	
+llamacpp-baseline	L07	법령 요약	CLEAR	0	37		stop	
+llamacpp-baseline	L08	법령 요약	CLEAR	0	326		length	
+llamacpp-baseline	L09	법령 요약	CLEAR	0	97		stop	
+llamacpp-baseline	L10	법령 요약	HIT	2	301	日日	length	
+llamacpp-baseline	L11	법령 요약	CLEAR	0	60		stop	
+llamacpp-baseline	L12	법령 요약	CLEAR	0	122		stop	
+llamacpp-baseline	L13	법령 요약	CLEAR	0	20		stop	
+llamacpp-baseline	L14	법령 요약	CLEAR	0	52		stop	
+llamacpp-baseline	L15	법령 요약	CLEAR	0	51		stop	
+ollama-baseline	D01	일상	CLEAR	0	318		stop	
+ollama-baseline	D02	일상	CLEAR	0	195		stop	
+ollama-baseline	D03	일상	CLEAR	0	247		stop	
+ollama-baseline	D04	일상	HIT	2	159	尴尬	stop	
+ollama-baseline	D05	일상	CLEAR	0	155		stop	
+ollama-baseline	D06	일상	HIT	6	230	诱惑使用时间	stop	
+ollama-baseline	D07	일상	CLEAR	0	232		stop	
+ollama-baseline	D08	일상	CLEAR	0	212		stop	
+ollama-baseline	D09	일상	CLEAR	0	193		stop	
+ollama-baseline	D10	일상	HIT	4	317	装箱住址	stop	
+ollama-baseline	D11	일상	CLEAR	0	134		stop	
+ollama-baseline	D12	일상	CLEAR	0	81		stop	
+ollama-baseline	D13	일상	CLEAR	0	209		stop	
+ollama-baseline	D14	일상	CLEAR	0	340		length	
+ollama-baseline	D15	일상	CLEAR	0	239		stop	
+ollama-baseline	M01	업무 메일	CLEAR	0	119		stop	
+ollama-baseline	M02	업무 메일	CLEAR	0	144		stop	
+ollama-baseline	M03	업무 메일	CLEAR	0	192		stop	
+ollama-baseline	M04	업무 메일	CLEAR	0	326		length	
+ollama-baseline	M05	업무 메일	CLEAR	0	62		stop	
+ollama-baseline	M06	업무 메일	HIT	10	306	全体员工各位书柜总务	stop	
+ollama-baseline	M07	업무 메일	CLEAR	0	138		stop	
+ollama-baseline	M08	업무 메일	CLEAR	0	163		stop	
+ollama-baseline	M09	업무 메일	CLEAR	0	170		stop	
+ollama-baseline	M10	업무 메일	CLEAR	0	185		stop	
+ollama-baseline	M11	업무 메일	CLEAR	0	134		stop	
+ollama-baseline	M12	업무 메일	CLEAR	0	100		stop	
+ollama-baseline	M13	업무 메일	CLEAR	0	181		stop	
+ollama-baseline	M14	업무 메일	CLEAR	0	139		stop	
+ollama-baseline	M15	업무 메일	CLEAR	0	176		stop	
+ollama-baseline	T01	기술 설명	CLEAR	0	237		stop	
+ollama-baseline	T02	기술 설명	CLEAR	0	332		length	
+ollama-baseline	T03	기술 설명	CLEAR	0	191		stop	
+ollama-baseline	T04	기술 설명	CLEAR	0	364		stop	
+ollama-baseline	T05	기술 설명	CLEAR	0	444		length	
+ollama-baseline	T06	기술 설명	CLEAR	0	317		stop	
+ollama-baseline	T07	기술 설명	CLEAR	0	447		length	
+ollama-baseline	T08	기술 설명	CLEAR	0	126		stop	
+ollama-baseline	T09	기술 설명	CLEAR	0	428		length	
+ollama-baseline	T10	기술 설명	HIT	4	208	无法正常	stop	
+ollama-baseline	T11	기술 설명	CLEAR	0	378		length	
+ollama-baseline	T12	기술 설명	CLEAR	0	318		length	
+ollama-baseline	T13	기술 설명	CLEAR	0	164		stop	
+ollama-baseline	T14	기술 설명	CLEAR	0	357		length	
+ollama-baseline	T15	기술 설명	CLEAR	0	333		length	
+ollama-baseline	L01	법령 요약	CLEAR	0	48		stop	
+ollama-baseline	L02	법령 요약	CLEAR	0	57		stop	
+ollama-baseline	L03	법령 요약	CLEAR	0	64		stop	
+ollama-baseline	L04	법령 요약	CLEAR	0	47		stop	
+ollama-baseline	L05	법령 요약	CLEAR	0	123		stop	
+ollama-baseline	L06	법령 요약	CLEAR	0	74		stop	
+ollama-baseline	L07	법령 요약	CLEAR	0	37		stop	
+ollama-baseline	L08	법령 요약	CLEAR	0	250		stop	
+ollama-baseline	L09	법령 요약	CLEAR	0	85		stop	
+ollama-baseline	L10	법령 요약	HIT	6	300	日曆日作業日	length	
+ollama-baseline	L11	법령 요약	CLEAR	0	54		stop	
+ollama-baseline	L12	법령 요약	HIT	4	139	异常情况	stop	
+ollama-baseline	L13	법령 요약	CLEAR	0	20		stop	
+ollama-baseline	L14	법령 요약	CLEAR	0	51		stop	
+ollama-baseline	L15	법령 요약	CLEAR	0	153		stop	
+llamacpp-han-suppression	D01	일상	CLEAR	0	303		length	
+llamacpp-han-suppression	D02	일상	CLEAR	0	126		stop	
+llamacpp-han-suppression	D03	일상	CLEAR	0	174		stop	
+llamacpp-han-suppression	D04	일상	CLEAR	0	164		stop	
+llamacpp-han-suppression	D05	일상	CLEAR	0	127		stop	
+llamacpp-han-suppression	D06	일상	CLEAR	0	226		stop	
+llamacpp-han-suppression	D07	일상	CLEAR	0	148		stop	
+llamacpp-han-suppression	D08	일상	CLEAR	0	162		stop	
+llamacpp-han-suppression	D09	일상	CLEAR	0	208		stop	
+llamacpp-han-suppression	D10	일상	CLEAR	0	223		stop	
+llamacpp-han-suppression	D11	일상	CLEAR	0	214		stop	
+llamacpp-han-suppression	D12	일상	CLEAR	0	86		stop	
+llamacpp-han-suppression	D13	일상	CLEAR	0	251		stop	
+llamacpp-han-suppression	D14	일상	CLEAR	0	332		stop	
+llamacpp-han-suppression	D15	일상	CLEAR	0	299		stop	
+llamacpp-han-suppression	M01	업무 메일	CLEAR	0	150		stop	
+llamacpp-han-suppression	M02	업무 메일	CLEAR	0	140		stop	
+llamacpp-han-suppression	M03	업무 메일	CLEAR	0	201		stop	
+llamacpp-han-suppression	M04	업무 메일	CLEAR	0	321		length	
+llamacpp-han-suppression	M05	업무 메일	CLEAR	0	101		stop	
+llamacpp-han-suppression	M06	업무 메일	CLEAR	0	197		stop	
+llamacpp-han-suppression	M07	업무 메일	CLEAR	0	184		stop	
+llamacpp-han-suppression	M08	업무 메일	CLEAR	0	221		stop	
+llamacpp-han-suppression	M09	업무 메일	CLEAR	0	96		stop	
+llamacpp-han-suppression	M10	업무 메일	CLEAR	0	261		stop	
+llamacpp-han-suppression	M11	업무 메일	CLEAR	0	141		stop	
+llamacpp-han-suppression	M12	업무 메일	CLEAR	0	124		stop	
+llamacpp-han-suppression	M13	업무 메일	CLEAR	0	182		stop	
+llamacpp-han-suppression	M14	업무 메일	CLEAR	0	167		stop	
+llamacpp-han-suppression	M15	업무 메일	CLEAR	0	120		stop	
+llamacpp-han-suppression	T01	기술 설명	CLEAR	0	323		stop	
+llamacpp-han-suppression	T02	기술 설명	CLEAR	0	385		length	
+llamacpp-han-suppression	T03	기술 설명	CLEAR	0	271		stop	
+llamacpp-han-suppression	T04	기술 설명	CLEAR	0	414		length	
+llamacpp-han-suppression	T05	기술 설명	CLEAR	0	447		length	
+llamacpp-han-suppression	T06	기술 설명	CLEAR	0	358		stop	
+llamacpp-han-suppression	T07	기술 설명	CLEAR	0	471		length	
+llamacpp-han-suppression	T08	기술 설명	CLEAR	0	137		stop	
+llamacpp-han-suppression	T09	기술 설명	CLEAR	0	438		length	
+llamacpp-han-suppression	T10	기술 설명	CLEAR	0	165		stop	
+llamacpp-han-suppression	T11	기술 설명	CLEAR	0	387		length	
+llamacpp-han-suppression	T12	기술 설명	CLEAR	0	261		length	
+llamacpp-han-suppression	T13	기술 설명	CLEAR	0	157		stop	
+llamacpp-han-suppression	T14	기술 설명	CLEAR	0	374		length	
+llamacpp-han-suppression	T15	기술 설명	CLEAR	0	326		length	
+llamacpp-han-suppression	L01	법령 요약	CLEAR	0	48		stop	
+llamacpp-han-suppression	L02	법령 요약	CLEAR	0	55		stop	
+llamacpp-han-suppression	L03	법령 요약	CLEAR	0	66		stop	
+llamacpp-han-suppression	L04	법령 요약	CLEAR	0	47		stop	
+llamacpp-han-suppression	L05	법령 요약	CLEAR	0	172		stop	
+llamacpp-han-suppression	L06	법령 요약	CLEAR	0	66		stop	
+llamacpp-han-suppression	L07	법령 요약	CLEAR	0	37		stop	
+llamacpp-han-suppression	L08	법령 요약	CLEAR	0	326		length	
+llamacpp-han-suppression	L09	법령 요약	CLEAR	0	97		stop	
+llamacpp-han-suppression	L10	법령 요약	CLEAR	0	324		length	
+llamacpp-han-suppression	L11	법령 요약	CLEAR	0	60		stop	
+llamacpp-han-suppression	L12	법령 요약	CLEAR	0	122		stop	
+llamacpp-han-suppression	L13	법령 요약	CLEAR	0	20		stop	
+llamacpp-han-suppression	L14	법령 요약	CLEAR	0	52		stop	
+llamacpp-han-suppression	L15	법령 요약	CLEAR	0	51		stop	
